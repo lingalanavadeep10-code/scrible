@@ -1,5 +1,4 @@
 node_modules
 .vercel
 .env*
-.claude
 google-client-id.txt
