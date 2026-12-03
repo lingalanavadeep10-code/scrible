@@ -1,0 +1,7 @@
+{
+  "name": "scrible",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Typing coach with error analytics and real-time race rooms (run locally with: node server.js)",
+  "engines": { "node": "22.x" }
+}
